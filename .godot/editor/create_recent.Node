@@ -1,0 +1,9 @@
+Label
+AnimatedSprite2D
+ProgressBar
+TileMapLayer
+VideoStreamPlayer
+Sprite2D
+CharacterBody2D
+Timer
+Camera2D
