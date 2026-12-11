@@ -1,7 +1,11 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1796968493
+::res://::1797031020
+export_presets.cfg::TextFile::-1::1797029938::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::3362067172632528743::1796537642::1796966047::1::::<><><>0<>0<>6103319cc708e2c1254b4eb09a0857bc<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://assets/::1796971091
+options.tscn::PackedScene::1507753396439151635::1797027184::0::1::::<><><>0<>0<><>::uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf<>uid://c0d17eerrbi68::::res://scripts/options.gd<>uid://ck06r60aunku2::::res://assets/scenes/Screenshot 2026-12-12 085005.png<>uid://c4feq0cw0kn1r::::res://assets/pixil-frame-0(5).png
+textinput.tscn::PackedScene::4775829753970618683::1797025191::0::1::::<><><>0<>0<><>::uid://coiif4arsqq6p::::res://scripts/textinput.gd<>uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf<>uid://cog5m8udbg58j::::res://assets/scenes/Screenshot 2026-12-12 083713.png
+::res://assets/::1797026730
+pixil-frame-0(5).png::CompressedTexture2D::6818912479539743449::1797026730::1797026730::1::::<><><>0<>0<>b35329365dbfc3aff005ad096f02b41d<>res://.godot/imported/pixil-frame-0(5).png-0c1ecaae9b3489ec5bb55e754c5dd965.ctex::
 pixil-frame-0(18).png::CompressedTexture2D::7157109934388271223::1796541428::1796965962::1::::<><><>0<>0<>be71da2c850df8ad585c873efb7f3891<>res://.godot/imported/pixil-frame-0(18).png-58406953f7d97451c4870cc0e9b1b339.ctex::
 Screenshot 2026-12-11 173759.png::CompressedTexture2D::8035212634780541184::1796971091::1796971092::1::::<><><>0<>0<>f29c2583af76c8c0c0f0a342383f5251<>res://.godot/imported/Screenshot 2026-12-11 173759.png-08eac82f5891480a833fa7ef34067df0.ctex::
 ::res://assets/boss/::1796966085
@@ -27,28 +31,36 @@ pixil-frame-0(22).png::CompressedTexture2D::3212057949084635270::1796709436::179
 pixilart-sprite(1).png::CompressedTexture2D::1161308563268926158::1796800424::1796965960::1::::<><><>0<>0<>3a8842aadfebef3608b3150e365a00d4<>res://.godot/imported/pixilart-sprite(1).png-b59e35459c3ffdc53326744aecefd15b.ctex::
 pixilart-sprite(2).png::CompressedTexture2D::3953886777718891066::1796966951::1796966952::1::::<><><>0<>0<>ab5449bfa3f6ffea79fd75f1c463174a<>res://.godot/imported/pixilart-sprite(2).png-7a8637985b898c138de51cc4c1d26208.ctex::
 pixilart-sprite.png::CompressedTexture2D::2433128753564214314::1796799836::1796965960::1::::<><><>0<>0<>41a4a2ccdf6407aac776578aef16f3a5<>res://.godot/imported/pixilart-sprite.png-39509c9e0acd29005f27934493a7a7a4.ctex::
-::res://assets/scenes/::1796969413
+::res://assets/scenes/::1797025818
 pixil-frame-0(3).png::CompressedTexture2D::246456882245611815::1796967568::1796967568::1::::<><><>0<>0<>60d60f6a6c08441b11b9311fcf61a20e<>res://.godot/imported/pixil-frame-0(3).png-be55203e0b33b19ccba4f691975b7891.ctex::
 pixil-frame-0(4).png::CompressedTexture2D::5849702645503537950::1796969413::1796969413::1::::<><><>0<>0<>bc6b8faebed31926cfd70937a97e93c7<>res://.godot/imported/pixil-frame-0(4).png-165bdefbdec8759ad065b4ab64bc65c5.ctex::
-::res://assets/sounds/::1796970479
+Screenshot 2026-12-12 083713.png::CompressedTexture2D::5769716148457424131::1797025043::1797025043::1::::<><><>0<>0<>2a046f22b2e2565f19e886b0551d1aea<>res://.godot/imported/Screenshot 2026-12-12 083713.png-0921f05e034ee56b34d8816a48914f85.ctex::
+Screenshot 2026-12-12 085005.png::CompressedTexture2D::5528253499761378771::1797025818::1797025818::1::::<><><>0<>0<>18421e0bd99a112ef02f8ed5c4f099f8<>res://.godot/imported/Screenshot 2026-12-12 085005.png-9f5948945b99f47c35be02079bf05c0d.ctex::
+::res://assets/sounds/::1797027864
+bouncyrunner-boss-fight-one-400508.mp3::AudioStreamMP3::4845008889642084807::1797027723::1797027724::1::::<><><>0<>0<>043a85cd9dcf44e64d3c40faab580036<>res://.godot/imported/bouncyrunner-boss-fight-one-400508.mp3-ba847b03e2952c5c417e9598302b2c3e.mp3str::
 New_Personal_Project(1).mp3::AudioStreamMP3::2827449854466458524::1796970086::1796970086::1::::<><><>0<>0<>14ea9982508b8f71582a51c4cb4c5aa7<>res://.godot/imported/New_Personal_Project(1).mp3-b12440a2047168d6537d9b053307d282.mp3str::
+siarhei_korbut-twilight-game-menu-loop-581124.mp3::AudioStreamMP3::8772983443068172779::1797027863::1797027864::1::::<><><>0<>0<>1383923cbe359640ccfef48c7c86fcfc<>res://.godot/imported/siarhei_korbut-twilight-game-menu-loop-581124.mp3-16b528ec14e0183e6ca2e8455766587e.mp3str::
 Smash.mp3::AudioStreamMP3::565983881007704512::1796970347::1796970348::1::::<><><>0<>0<>c37128ca04d8ef19b4d95a4c2930cb20<>res://.godot/imported/Smash.mp3-43914ceb757a8258fa7c06f60f9f1e7c.mp3str::
 zelda-rupee-tp.mp3::AudioStreamMP3::4736787522674999861::1796970479::1796970479::1::::<><><>0<>0<>501ea6849a44948399562fd45ec841ea<>res://.godot/imported/zelda-rupee-tp.mp3-031878905e1eff983cbd17e7acc4293f.mp3str::
-::res://assets/videos/::1796966085
-263139(1).ogv::VideoStreamTheora::6622038143201376146::1796711620::0::1::::<><><>0<>0<><>::
-263139.ogv::VideoStreamTheora::3288097655916580768::1796711122::0::1::::<><><>0<>0<><>::
-::res://scenes/::1796971067
-arena.tscn::PackedScene::6922702538772868156::1796969568::0::1::::<><><>0<>0<><>::uid://b6y8ir3g3wo1u::::res://assets/lava/freelavatileset-Sheet.png<>uid://c877s4r4bmhal::::res://assets/pixil-frame-0(18).png<>uid://bkl3wihxafmnj::::res://scenes/boss.tscn<>uid://cg8sfk6stld50::::res://scenes/cam.tscn<>uid://ceieegsballxt::::res://assets/fonts/Energy.ttf<>uid://b0d7gd0wkyp02::::res://scenes/hero.tscn
+::res://assets/videos/::1796971929
+::res://scenes/::1797029134
+arena.tscn::PackedScene::6922702538772868156::1797028582::0::1::::<><><>0<>0<><>::uid://b6y8ir3g3wo1u::::res://assets/lava/freelavatileset-Sheet.png<>uid://q87e2n1w1t2b::::res://scripts/arena.gd<>uid://c877s4r4bmhal::::res://assets/pixil-frame-0(18).png<>uid://bkl3wihxafmnj::::res://scenes/boss.tscn<>uid://cg8sfk6stld50::::res://scenes/cam.tscn<>uid://ceieegsballxt::::res://assets/fonts/Energy.ttf<>uid://b0d7gd0wkyp02::::res://scenes/hero.tscn
 boss.tscn::PackedScene::3112757070677108795::1796970888::0::1::::<><><>0<>0<><>::uid://b5fmpw4r770i8::::res://assets/boss/pixil-frame-0(19).png<>uid://dpf5fam4uxx2k::::res://scripts/boss.gd<>uid://doq00xr1w1ltu::::res://assets/boss/pixilart-sprite(7).png<>uid://dnnplmopshaxi::::res://assets/boss/pixil-frame-0(21).png<>uid://b2q0dnppb4cmq::::res://assets/boss/pixilart-sprite(11).png<>uid://byh811epgjki8::::res://assets/boss/pixilart-sprite(12).png<>uid://qpt3ut1jcrlk::::res://assets/boss/pixilart-sprite(8).png<>uid://50c52c44v5aq::::res://assets/boss/pixilart-sprite(13).png<>uid://ceieegsballxt::::res://assets/fonts/Energy.ttf<>uid://bgjvxla3qhoue::::res://assets/sounds/New_Personal_Project(1).mp3<>uid://icfw3vtfx1i7::::res://assets/sounds/Smash.mp3<>uid://b8qsg0nxnbjer::::res://assets/sounds/zelda-rupee-tp.mp3<>uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf
 cam.tscn::PackedScene::5263201303903793065::1796965966::0::1::::<><><>0<>0<><>::uid://bcp1rapbsoqws::::res://scripts/cam.gd
+credits.tscn::PackedScene::4119308214918875578::1797028951::0::1::::<><><>0<>0<><>::uid://de12t81445523::::res://scripts/credits.gd<>uid://ck06r60aunku2::::res://assets/scenes/Screenshot 2026-12-12 085005.png<>uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf
+global.tscn::PackedScene::636840163339395130::1797028334::0::1::::<><><>0<>0<><>::uid://ca8d8yf3cv7q1::::res://scripts/global.gd<>uid://cba7uamjspi04::::res://assets/sounds/bouncyrunner-boss-fight-one-400508.mp3<>uid://dw8x0xop50mm2::::res://assets/sounds/siarhei_korbut-twilight-game-menu-loop-581124.mp3
 hero.tscn::PackedScene::4149288763642111241::1796969030::0::1::::<><><>0<>0<><>::uid://bawvjmaagiu63::::res://assets/player/pixilart-sprite.png<>uid://dn64viicmlgx::::res://scripts/hero.gd<>uid://djjv3spdl22d1::::res://assets/player/pixil-frame-0(1).png<>uid://bxp1joadmxnk8::::res://assets/player/pixil-frame-0(2).png<>uid://bwlj64221couk::::res://assets/player/pixilart-sprite(2).png<>uid://qsst2hm77kv3::::res://assets/player/pixilart-sprite(1).png<>uid://ceieegsballxt::::res://assets/fonts/Energy.ttf
-global.tscn::PackedScene::636840163339395130::1796968699::0::1::::<><><>0<>0<><>::uid://ca8d8yf3cv7q1::::res://scripts/global.gd
-lose.tscn::PackedScene::3537372682089961363::1796969457::0::1::::<><><>0<>0<><>::uid://c7t5a3mjgfd7f::::res://scenes/win.gd<>uid://cplv0ouhls0a1::::res://assets/scenes/pixil-frame-0(4).png<>uid://cprg3ktb72fxu::::res://assets/fonts/PixelOperatorMono8.ttf
-menu.tscn::PackedScene::6340510091529555593::1796971067::0::1::::<><><>0<>0<><>::uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf
-win.gd::GDScript::7059930540521963001::1796969187::0::1::::<>Node2D<><>0<>0<><>::
-win.tscn::PackedScene::1252855973272862610::1796969187::0::1::::<><><>0<>0<><>::uid://drndx27sbrsx::::res://assets/scenes/pixil-frame-0(3).png<>uid://c7t5a3mjgfd7f::::res://scenes/win.gd<>uid://cprg3ktb72fxu::::res://assets/fonts/PixelOperatorMono8.ttf
-::res://scripts/::1796971028
-boss.gd::GDScript::8224247053055544724::1796970811::0::1::::<>Node2D<><>0<>0<><>::
+lose.tscn::PackedScene::3537372682089961363::1797029132::0::1::::<><><>0<>0<><>::uid://c7t5a3mjgfd7f::::res://scenes/win.gd<>uid://cplv0ouhls0a1::::res://assets/scenes/pixil-frame-0(4).png<>uid://cprg3ktb72fxu::::res://assets/fonts/PixelOperatorMono8.ttf
+menu.gd::GDScript::7763582797492355735::1797028951::0::1::::<>Node2D<><>0<>0<><>::
+menu.tscn::PackedScene::6340510091529555593::1797029058::0::1::::<><><>0<>0<><>::uid://diu0csai2tlbb::::res://scenes/menu.gd<>uid://dmqk1pr3t5k1e::::res://assets/Screenshot 2026-12-11 173759.png<>uid://dg6pcx45ceo8t::::res://assets/fonts/Pixelta.ttf<>uid://cabpholxmsopv::::res://textinput.tscn
+win.gd::GDScript::7059930540521963001::1797029019::0::1::::<>Node2D<><>0<>0<><>::
+win.tscn::PackedScene::1252855973272862610::1797029134::0::1::::<><><>0<>0<><>::uid://drndx27sbrsx::::res://assets/scenes/pixil-frame-0(3).png<>uid://c7t5a3mjgfd7f::::res://scenes/win.gd<>uid://cprg3ktb72fxu::::res://assets/fonts/PixelOperatorMono8.ttf
+::res://scripts/::1797028951
+arena.gd::GDScript::1193097490461313683::1797027953::0::1::::<>Node2D<><>0<>0<><>::
+boss.gd::GDScript::8224247053055544724::1797028582::0::1::::<>Node2D<><>0<>0<><>::
 cam.gd::GDScript::2559373060830498990::1796708588::0::1::::ShakeableCamera<>Camera2D<><>0<>0<><>::
+credits.gd::GDScript::7495366310918939786::1797028951::0::1::::<>Node2D<><>0<>0<><>::
+global.gd::GDScript::4841208185007488706::1797028339::0::1::::<>Node2D<><>0<>0<><>::
 hero.gd::GDScript::239338572231305615::1796969187::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
-global.gd::GDScript::4841208185007488706::1796971028::0::1::::<>Node2D<><>0<>0<><>::
+options.gd::GDScript::6535391595883863575::1797027354::0::1::::<>Node2D<><>0<>0<><>::
+textinput.gd::GDScript::5772496389237048749::1797025137::0::1::::<>Node2D<><>0<>0<><>::

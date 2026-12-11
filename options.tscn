@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://vqmqi0mf08fn"]
+
+[ext_resource type="FontFile" uid="uid://dg6pcx45ceo8t" path="res://assets/fonts/Pixelta.ttf" id="1_5v8ap"]
+[ext_resource type="Script" uid="uid://c0d17eerrbi68" path="res://scripts/options.gd" id="1_ao2gm"]
+[ext_resource type="Texture2D" uid="uid://ck06r60aunku2" path="res://assets/scenes/Screenshot 2026-12-12 085005.png" id="1_se8ut"]
+[ext_resource type="Texture2D" uid="uid://c4feq0cw0kn1r" path="res://assets/pixil-frame-0(5).png" id="4_07a1d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_se8ut"]
+bg_color = Color(0.41675416, 5.715527e-07, 1.4439226e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ao2gm"]
+bg_color = Color(0.7533901, 8.904189e-07, 5.7756904e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_07a1d"]
+bg_color = Color(0.99999994, 0.04050345, 0.022352884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Options" type="Node2D" unique_id=991636719]
+script = ExtResource("1_ao2gm")
+
+[node name="Screenshot20261212085005" type="Sprite2D" parent="." unique_id=1959746301]
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
+texture_filter = 1
+position = Vector2(607, 365)
+scale = Vector2(5, 5)
+texture = ExtResource("1_se8ut")
+
+[node name="Back" type="Button" parent="." unique_id=1195269705]
+offset_left = -463.0
+offset_top = 240.0
+offset_right = 662.0
+offset_bottom = 300.0
+theme_override_fonts/font = ExtResource("1_5v8ap")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_se8ut")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ao2gm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_07a1d")
+text = "Back"
+
+[node name="Mute" type="Button" parent="." unique_id=1651413161]
+offset_left = -217.0
+offset_top = 320.0
+offset_right = 662.0
+offset_bottom = 380.0
+theme_override_fonts/font = ExtResource("1_5v8ap")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_se8ut")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ao2gm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_07a1d")
+text = "Mute/Unmute Audio"
+
+[node name="PixilFrame0(5)" type="Sprite2D" parent="." unique_id=320914415]
+texture_filter = 1
+position = Vector2(1000, 260)
+scale = Vector2(3, 3)
+texture = ExtResource("4_07a1d")
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Mute" to="." method="_on_mute_pressed"]

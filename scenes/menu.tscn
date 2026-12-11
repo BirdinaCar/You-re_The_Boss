@@ -3,21 +3,118 @@
 [ext_resource type="Script" uid="uid://diu0csai2tlbb" path="res://scenes/menu.gd" id="1_con2f"]
 [ext_resource type="Texture2D" uid="uid://dmqk1pr3t5k1e" path="res://assets/Screenshot 2026-12-11 173759.png" id="1_vjb58"]
 [ext_resource type="FontFile" uid="uid://dg6pcx45ceo8t" path="res://assets/fonts/Pixelta.ttf" id="1_yqeox"]
+[ext_resource type="PackedScene" uid="uid://cabpholxmsopv" path="res://textinput.tscn" id="4_mhnvy"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
 bg_color = Color(0.41675416, 5.715527e-07, 1.4439226e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_con2f"]
 bg_color = Color(0.7533901, 8.904189e-07, 5.7756904e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mhnvy"]
 bg_color = Color(0.99999994, 0.04050345, 0.022352884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="Animation" id="Animation_mhnvy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("textinput:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4ytvr"]
+resource_name = "disappear"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("textinput:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_13sgg"]
+resource_name = "on"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("textinput:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_g3eks"]
+resource_name = "popup"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("textinput:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_v86rl"]
+resource_name = "reg"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("textinput:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_13sgg"]
+_data = {
+&"RESET": SubResource("Animation_mhnvy"),
+&"disappear": SubResource("Animation_4ytvr"),
+&"on": SubResource("Animation_13sgg"),
+&"popup": SubResource("Animation_g3eks"),
+&"reg": SubResource("Animation_v86rl")
+}
 
 [node name="Menu" type="Node2D" unique_id=1218445124]
 script = ExtResource("1_con2f")
 
 [node name="Screenshot20261211173759" type="Sprite2D" parent="." unique_id=1772331411]
-modulate = Color(0.40069774, 0.40069774, 0.40069768, 1)
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
 position = Vector2(564, 232.99998)
 scale = Vector2(2.25, 2.47)
 texture = ExtResource("1_vjb58")
@@ -44,7 +141,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
 text = "Start"
 
 [node name="Options" type="Button" parent="." unique_id=1228195135]
-offset_left = -423.0
+offset_left = -267.0
 offset_top = 320.0
 offset_right = 662.0
 offset_bottom = 380.0
@@ -53,7 +150,7 @@ theme_override_font_sizes/font_size = 48
 theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
 theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
-text = "Options"
+text = "Options/Controls"
 
 [node name="change name" type="Button" parent="." unique_id=135917693]
 offset_left = -332.0
@@ -68,7 +165,19 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
 text = "Change Name"
 
 [node name="Quit" type="Button" parent="." unique_id=434656615]
-offset_left = -482.0
+offset_left = -487.0
+offset_top = 560.0
+offset_right = 662.0
+offset_bottom = 620.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = "Quit"
+
+[node name="Credits" type="Button" parent="." unique_id=955365591]
+offset_left = -439.0
 offset_top = 480.0
 offset_right = 662.0
 offset_bottom = 540.0
@@ -77,7 +186,18 @@ theme_override_font_sizes/font_size = 48
 theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
 theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
-text = "Quit"
+text = "Credits"
+
+[node name="textinput" parent="." unique_id=739052069 instance=ExtResource("4_mhnvy")]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(640, 300)
+
+[node name="text_popup" type="AnimationPlayer" parent="." unique_id=637553707]
+libraries/ = SubResource("AnimationLibrary_13sgg")
+autoplay = &"on"
 
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="change name" to="." method="_on_change_name_pressed"]
 [connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Credits" to="." method="_on_credits_pressed"]

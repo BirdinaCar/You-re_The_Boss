@@ -1,6 +1,7 @@
-Button
 Label
 AudioStreamPlayer
+LineEdit
+Button
 Sprite2D
 AnimatedSprite2D
 ProgressBar

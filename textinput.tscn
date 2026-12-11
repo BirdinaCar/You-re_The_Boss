@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cabpholxmsopv"]
+
+[ext_resource type="Script" uid="uid://coiif4arsqq6p" path="res://scripts/textinput.gd" id="1_5051d"]
+[ext_resource type="FontFile" uid="uid://dg6pcx45ceo8t" path="res://assets/fonts/Pixelta.ttf" id="1_aexjn"]
+[ext_resource type="Texture2D" uid="uid://cog5m8udbg58j" path="res://assets/scenes/Screenshot 2026-12-12 083713.png" id="1_lvpw0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i66so"]
+bg_color = Color(0.2231029, 0.2231029, 0.22310278, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="textinput" type="Node2D" unique_id=739052069]
+script = ExtResource("1_5051d")
+
+[node name="Screenshot20261212083713" type="Sprite2D" parent="." unique_id=1872225993]
+modulate = Color(1, 1, 1, 0.3882353)
+position = Vector2(257, 113)
+scale = Vector2(42.82, 61.518517)
+texture = ExtResource("1_lvpw0")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=679111145]
+offset_left = -200.0
+offset_right = 200.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0.8745098, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_aexjn")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_i66so")
+placeholder_text = "Enter Your Name Here"
+alignment = 1
+
+[connection signal="text_changed" from="LineEdit" to="." method="_on_line_edit_text_changed"]

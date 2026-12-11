@@ -103,17 +103,17 @@ func _process(_delta: float) -> void:
 
 		eye.position = Vector2(0, 0)
 
-	if Input.is_action_just_pressed("heal") and energy >= 1 and your_turn:
+	if Input.is_action_just_pressed("heal") and energy >= 2 and your_turn:
 		eye.play("heal")
 		heal.play()
 
-		energy -= 1
+		energy -= 2
 		your_turn = false
 
 		await eye.animation_finished
 
-		if health <= 89:
-			health += 10
+		if health <= 84:
+			health += 15
 		else:
 			health = 100
 
@@ -170,7 +170,6 @@ func _on_hero_boss_turn(boss_hp: Variant, hero_hp: Variant) -> void:
 	your_turn = true
 
 	energy += 1
-	print(energy)
 
 	health = boss_hp
 	player_health = hero_hp

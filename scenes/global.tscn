@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://jcqwudoa8dmo"]
 
 [ext_resource type="Script" uid="uid://ca8d8yf3cv7q1" path="res://scripts/global.gd" id="1_4pk28"]
+[ext_resource type="AudioStream" uid="uid://cba7uamjspi04" path="res://assets/sounds/bouncyrunner-boss-fight-one-400508.mp3" id="2_opebo"]
+[ext_resource type="AudioStream" uid="uid://dw8x0xop50mm2" path="res://assets/sounds/siarhei_korbut-twilight-game-menu-loop-581124.mp3" id="3_m3l3d"]
 
 [node name="global" type="Node2D" unique_id=1406320901]
 script = ExtResource("1_4pk28")
+
+[node name="ingame" type="AudioStreamPlayer" parent="." unique_id=767660200]
+stream = ExtResource("2_opebo")
+
+[node name="menu" type="AudioStreamPlayer" parent="." unique_id=1106767019]
+stream = ExtResource("3_m3l3d")
+volume_db = -5.0

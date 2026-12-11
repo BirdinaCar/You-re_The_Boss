@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Global="*uid://ca8d8yf3cv7q1"
+Global="*uid://jcqwudoa8dmo"
 
 [display]
 
@@ -301,3 +301,4 @@ skip={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"

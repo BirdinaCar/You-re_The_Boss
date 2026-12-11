@@ -1,0 +1,11 @@
+res://scenes/arena.tscn::87451b02d1ea711a74b4f8f404e3b12c::1797028582::res://.godot/exported/133200997/export-a4de5e1f3ea5bccc0e835cc4a2e40ae5-arena.scn
+res://scenes/boss.tscn::c39614835d72efff69ccaeedf074263e::1796970888::res://.godot/exported/133200997/export-7649a76be24b0454ff92379a9b1bf3ce-boss.scn
+res://scenes/cam.tscn::7ea79cca519d201a333970fc8e7c3f21::1796965966::res://.godot/exported/133200997/export-03ed2ef9a306cbe0d023e4e98460c41b-cam.scn
+res://scenes/global.tscn::6be42b93de1317ef29151d7a17f0c4ae::1797028334::res://.godot/exported/133200997/export-c49e1122a5a97eb09526f8c4b4de4935-global.scn
+res://scenes/hero.tscn::8e9575e9492f20f13bd68f7a8d0f3538::1796969030::res://.godot/exported/133200997/export-6e6f512f78c3c1887e2bbacd7cff7128-hero.scn
+res://scenes/lose.tscn::9d7866c64b729937dcf41d9e537c340b::1797029132::res://.godot/exported/133200997/export-efc2149ab720599002ee64c5ecd89a61-lose.scn
+res://scenes/menu.tscn::a63c5fe9d7ea6f514be823b7185597ac::1797029058::res://.godot/exported/133200997/export-1ce5c86e8ca186dcaaeaa8726f1268db-menu.scn
+res://scenes/credits.tscn::cb129947d2e50d64761b9965b7a4c919::1797028951::res://.godot/exported/133200997/export-5458de4021be8c034221a84b705724a2-credits.scn
+res://scenes/win.tscn::b72487d05b30462c612a47fbb165f4f7::1797029134::res://.godot/exported/133200997/export-e41299e7d84cfbe18855bcc85300cd13-win.scn
+res://options.tscn::9eac77ff9d1a2c8d2a5943b8a6a38e76::1797027184::res://.godot/exported/133200997/export-81d5e5f4d8ea6b28f46e73e417c2a457-options.scn
+res://textinput.tscn::9e13fe3f530a93f2eb094ddc22b37201::1797025191::res://.godot/exported/133200997/export-df5cb3126082d122aa2cfc77d7db68a3-textinput.scn

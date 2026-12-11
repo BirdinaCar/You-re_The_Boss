@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://c5vn5tx1x3oqu"]
 
 [ext_resource type="Texture2D" uid="uid://b6y8ir3g3wo1u" path="res://assets/lava/freelavatileset-Sheet.png" id="1_4ag8t"]
+[ext_resource type="Script" uid="uid://q87e2n1w1t2b" path="res://scripts/arena.gd" id="1_dpxgc"]
 [ext_resource type="Texture2D" uid="uid://c877s4r4bmhal" path="res://assets/pixil-frame-0(18).png" id="1_e05a3"]
 [ext_resource type="PackedScene" uid="uid://bkl3wihxafmnj" path="res://scenes/boss.tscn" id="2_wl4x5"]
 [ext_resource type="PackedScene" uid="uid://cg8sfk6stld50" path="res://scenes/cam.tscn" id="3_olpmc"]
@@ -684,6 +685,7 @@ texture = ExtResource("1_e05a3")
 sources/3 = SubResource("TileSetAtlasSource_wl4x5")
 
 [node name="Arena" type="Node2D" unique_id=132239956]
+script = ExtResource("1_dpxgc")
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1171323899]
 texture_filter = 1
@@ -701,6 +703,7 @@ tile_set = SubResource("TileSet_g4v7s")
 position = Vector2(643, 298)
 
 [node name="Boss" parent="." unique_id=448097310 instance=ExtResource("2_wl4x5")]
+texture_filter = 1
 position = Vector2(640, 640)
 
 [node name="Cam" parent="." unique_id=582953861 instance=ExtResource("3_olpmc")]
