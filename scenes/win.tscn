@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://r35mcgpejyva"]
+
+[ext_resource type="Texture2D" uid="uid://drndx27sbrsx" path="res://assets/scenes/pixil-frame-0(3).png" id="1_826fv"]
+[ext_resource type="Script" uid="uid://c7t5a3mjgfd7f" path="res://scenes/win.gd" id="1_iiocm"]
+[ext_resource type="FontFile" uid="uid://cprg3ktb72fxu" path="res://assets/fonts/PixelOperatorMono8.ttf" id="2_iiocm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q3irj"]
+bg_color = Color(0.6156863, 0, 0.039215688, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pnxc8"]
+bg_color = Color(0.41032708, 5.8358535e-07, 1.4439226e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0nkdx"]
+bg_color = Color(0.22225624, 1.5492085e-07, 5.4147094e-08, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="win" type="Node2D" unique_id=728330025]
+script = ExtResource("1_iiocm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1288699002]
+texture_filter = 1
+position = Vector2(640, 360)
+scale = Vector2(3.185, 3.185)
+texture = ExtResource("1_826fv")
+
+[node name="next" type="Button" parent="." unique_id=1207945475]
+texture_filter = 1
+offset_left = 680.0
+offset_top = 375.0
+offset_right = 952.0
+offset_bottom = 435.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_iiocm")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_q3irj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pnxc8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0nkdx")
+text = "NEXT PLAYER"
+
+[node name="home" type="Button" parent="." unique_id=1069572519]
+texture_filter = 1
+offset_left = 360.0
+offset_top = 375.0
+offset_right = 510.0
+offset_bottom = 435.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_iiocm")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_q3irj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pnxc8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0nkdx")
+text = "HOME"
+
+[connection signal="pressed" from="next" to="." method="_on_next_pressed"]
+[connection signal="pressed" from="home" to="." method="_on_home_pressed"]

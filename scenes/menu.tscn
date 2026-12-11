@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cwlnjlyuo8den"]
+
+[ext_resource type="Script" uid="uid://diu0csai2tlbb" path="res://scenes/menu.gd" id="1_con2f"]
+[ext_resource type="Texture2D" uid="uid://dmqk1pr3t5k1e" path="res://assets/Screenshot 2026-12-11 173759.png" id="1_vjb58"]
+[ext_resource type="FontFile" uid="uid://dg6pcx45ceo8t" path="res://assets/fonts/Pixelta.ttf" id="1_yqeox"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
+bg_color = Color(0.41675416, 5.715527e-07, 1.4439226e-07, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_con2f"]
+bg_color = Color(0.7533901, 8.904189e-07, 5.7756904e-07, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mhnvy"]
+bg_color = Color(0.99999994, 0.04050345, 0.022352884, 1)
+
+[node name="Menu" type="Node2D" unique_id=1218445124]
+script = ExtResource("1_con2f")
+
+[node name="Screenshot20261211173759" type="Sprite2D" parent="." unique_id=1772331411]
+modulate = Color(0.40069774, 0.40069774, 0.40069768, 1)
+position = Vector2(564, 232.99998)
+scale = Vector2(2.25, 2.47)
+texture = ExtResource("1_vjb58")
+
+[node name="title" type="Label" parent="." unique_id=1342775658]
+offset_left = 60.0
+offset_top = 60.0
+offset_right = 409.0
+offset_bottom = 147.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 96
+text = "You're The Boss"
+
+[node name="Start" type="Button" parent="." unique_id=1050248194]
+offset_left = -463.0
+offset_top = 240.0
+offset_right = 662.0
+offset_bottom = 300.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = "Start"
+
+[node name="Options" type="Button" parent="." unique_id=1228195135]
+offset_left = -423.0
+offset_top = 320.0
+offset_right = 662.0
+offset_bottom = 380.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = "Options"
+
+[node name="change name" type="Button" parent="." unique_id=135917693]
+offset_left = -332.0
+offset_top = 400.0
+offset_right = 662.0
+offset_bottom = 460.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = "Change Name"
+
+[node name="Quit" type="Button" parent="." unique_id=434656615]
+offset_left = -482.0
+offset_top = 480.0
+offset_right = 662.0
+offset_bottom = 540.0
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = "Quit"
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

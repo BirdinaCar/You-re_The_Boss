@@ -1,9 +1,11 @@
+Button
 Label
+AudioStreamPlayer
+Sprite2D
 AnimatedSprite2D
 ProgressBar
 TileMapLayer
 VideoStreamPlayer
-Sprite2D
 CharacterBody2D
 Timer
 Camera2D

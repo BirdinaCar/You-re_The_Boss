@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cg8sfk6stld50"]
+
+[ext_resource type="Script" uid="uid://bcp1rapbsoqws" path="res://scripts/cam.gd" id="1_m73v5"]
+
+[node name="Cam" type="Camera2D" unique_id=582953861]
+position = Vector2(640, 360)
+script = ExtResource("1_m73v5")
+
+[node name="shake timer" type="Timer" parent="." unique_id=1448864642]
+wait_time = 0.9
+
+[node name="shake timer 2" type="Timer" parent="." unique_id=802808680]
+
+[node name="shake timer 3" type="Timer" parent="." unique_id=1945842653]
+
+[connection signal="timeout" from="shake timer" to="." method="_on_shake_timer_timeout"]
+[connection signal="timeout" from="shake timer 2" to="." method="_on_shake_timer_2_timeout"]
+[connection signal="timeout" from="shake timer 3" to="." method="_on_shake_timer_3_timeout"]
